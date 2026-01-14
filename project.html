@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Details</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Satoshi:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="project-details-page">
+
+  <div class="page">
+    <section class="hero">
+      <div class="hero-card">
+        <nav class="navbar" aria-label="Primary">
+          <a class="nav__link" href="index.html#home">Home</a>
+          <a class="nav__link" href="index.html#projects">Project</a>
+          <a class="nav__link" href="index.html#about">About me</a>
+          <a class="nav__link" href="index.html#contact">Contact me</a>
+          <a class="nav__link" href="index.html#skills">Skills</a>
+        </nav>
+
+        <div class="project-breadcrumb">
+          <a class="project-back" href="index.html#projects">← Back to Projects</a>
+        </div>
+
+        <div class="project-detail-panel" id="projectDetail" aria-label="Project details">
+          <div class="project-detail-grid">
+            <div class="project-detail-left">
+              <div class="projects-kicker">Project</div>
+              <h1 class="project-detail-title" id="projectTitle">Project Title</h1>
+              <p class="project-detail-desc" id="projectDesc">
+                Project description goes here.
+              </p>
+
+              <div class="project-detail-tags" id="projectTags" aria-label="Project tags"></div>
+
+              <div class="project-detail-actions" aria-label="Project actions">
+                <a class="proj-chip" id="projectDesignLink" href="#">View Design</a>
+                <a class="proj-chip" id="projectWireframeLink" href="#">Wireframing</a>
+              </div>
+            </div>
+
+            <div class="project-detail-right">
+              <div class="project-detail-media">
+                <img id="projectImg" class="project-detail-img" alt="Project preview" />
+                <div class="project-detail-fallback" id="projectImgFallback">Add project image</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer-bar">
+    <div class="footer-bar__inner">
+      <div class="footer-stack">
+        <div class="footer-brand">© <span id="year">2026</span> Shreejal Sthapit</div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+    ↑
+  </button>
+
+  <script type="module" src="gg.js"></script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Satoshi:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page" id="home">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card">
+        <nav class="navbar" aria-label="Primary">
+          <a class="nav__link nav__link--active" href="#home">Home</a>
+          <a class="nav__link" href="#projects">Project</a>
+          <a class="nav__link" href="#about">About me</a>
+          <a class="nav__link" href="#contact">Contact me</a>
+          <a class="nav__link" href="#skills">Skills</a>
+        </nav>
+
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="role-pill">UI/UX Designer</div>
+            <h1>Hi, I'm <span class="accent">Shrijal</span> Sthapit</h1>
+            <h2 class="hero-subtitle">Crafting Beautiful User Experiences</h2>
+            <p class="hero-text">
+              I design intuitive and visually stunning digital experiences that users love. From wireframes to
+              high-fidelity prototypes, I bring ideas to life.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="#projects">View my work</a>
+              <a class="btn btn--secondary" href="#contact">Lets talk</a>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="photo-card">
+              <img src="assets/pp.png" alt="Profile" class="photo" onerror="this.style.display='none'" />
+              <!-- <div class="photo-fallback">Add photo</div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="about-panel">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-kicker">About me</div>
+          <h2 class="about-title">Designing experiences that users love</h2>
+          <p class="about-text">
+            I'm a UI/UX designer based in Nepal, passionate about creating beautiful, intuitive, and user-centered
+            digital experiences that solve real problems.
+          </p>
+          <p class="about-text">
+            My design philosophy centers around simplicity, accessibility, and delight. Through research, iteration,
+            and collaboration, I craft interfaces that users enjoy interacting with.
+          </p>
+
+          <div class="stats-grid" aria-label="Key stats">
+            <div class="stat-card">
+              <div class="stat-value">100+</div>
+              <div class="stat-label">Designs Delivered</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">5+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">30+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">80%</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="about-photo-card">
+            <img src="assets/about.png" alt="Working" class="about-photo" onerror="this.style.display='none'" />
+            <!-- <div class="about-photo-fallback">Add about image</div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="skills-panel">
+      <div class="skills-header">
+        <div class="skills-kicker">Skill</div>
+        <h2 class="skills-title">Design Expertise</h2>
+        <p class="skills-subtitle">
+          Specialized in Figma-based design workflows, creating user-centered and visually compelling experiences.
+        </p>
+      </div>
+
+      <div class="tool-grid" aria-label="Design tools">
+        <article class="tool-card">
+          <div class="tool-icon tool-icon--figma" aria-hidden="true">
+            <span class="figma-dot fd1"></span>
+            <span class="figma-dot fd2"></span>
+            <span class="figma-dot fd3"></span>
+            <span class="figma-dot fd4"></span>
+            <span class="figma-dot fd5"></span>
+          </div>
+          <div class="tool-meta">
+            <div class="tool-kicker">Design Tool</div>
+            <div class="tool-name">Figma</div>
+          </div>
+          <ul class="tool-list">
+            <li>Wireframes & UI Design</li>
+            <li>Design systems</li>
+            <li>Prototyping</li>
+            <li>Design handoff</li>
+            <li>Plugins & automation</li>
+          </ul>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon tool-icon--xd" aria-hidden="true">
+            <span class="tool-icon-text">Xd</span>
+          </div>
+          <div class="tool-meta">
+            <div class="tool-kicker">Design Tool</div>
+            <div class="tool-name">Adobe XD</div>
+          </div>
+          <ul class="tool-list">
+            <li>Rapid prototyping</li>
+            <li>Component states</li>
+            <li>Interactive flows</li>
+            <li>Responsive layouts</li>
+            <li>Sharing & feedback</li>
+          </ul>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon tool-icon--ai" aria-hidden="true">
+            <span class="tool-icon-text">Ai</span>
+          </div>
+          <div class="tool-meta">
+            <div class="tool-kicker">Design Tool</div>
+            <div class="tool-name">Illustrator</div>
+          </div>
+          <ul class="tool-list">
+            <li>Icons & vector assets</li>
+            <li>Brand elements</li>
+            <li>Illustrations</li>
+            <li>Export for web</li>
+            <li>SVG optimization</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="projects-panel">
+      <div class="projects-header">
+        <div class="projects-kicker">Project</div>
+        <h2 class="projects-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid" aria-label="Projects">
+        <article class="proj-card">
+          <div class="proj-media">
+            <img src="assets/rms.png" alt="RMS System" class="proj-img" onerror="this.style.display='none'" />
+          </div>
+          <div class="proj-body">
+            <div class="proj-title">Restaurant Management</div>
+            <div class="proj-desc">
+              Conceptual UI/UX design for a restaurant management system with dashboard, orders, and analytics.
+            </div>
+           
+            <a class="proj-link" href="project.html?project=restaurant">View more</a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-media">
+            <img src="assets" alt="E-Commerce Platform" class="proj-img" onerror="this.style.display='none'" />
+            
+          </div>
+          <div class="proj-body">
+            <div class="proj-title">E-Commerce Platform</div>
+            <div class="proj-desc">
+              Complete UI/UX design for a restaurant + discovery platform with featured products, categories, and checkout.
+            </div>
+           
+            <a class="proj-link" href="project.html?project=ecommerce-discovery">View more</a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-media">
+            <img src="assets/project-3.jpg" alt="E-Commerce UI" class="proj-img" onerror="this.style.display='none'" />
+            <div class="proj-img-fallback">Add project image</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-title">E-Commerce Platform</div>
+            <div class="proj-desc">
+              Complete UI/UX design for a fashion + discovery platform with modern visuals, onboarding, and product pages.
+            </div>
+        
+            <a class="proj-link" href="project.html?project=ecommerce-fashion">View more</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="contact-panel">
+      <div class="contact-header">
+        <div class="contact-kicker">contect me</div>
+        <h2 class="contact-title">Get In Touch</h2>
+        <p class="contact-subtitle">
+          Have a project in mind or just want to chat? Feel free to reach out. I'm always open to discussing new
+          opportunities and ideas.
+        </p>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-card">
+          <form class="contact-form" action="#" method="post">
+            <div class="contact-grid">
+              <label class="contact-field">
+                <span class="contact-label">Name</span>
+                <input class="contact-input" type="text" name="name" placeholder="Your Name" required />
+              </label>
+
+              <label class="contact-field">
+                <span class="contact-label">Email</span>
+                <input class="contact-input" type="email" name="email" placeholder="Enter your email" required />
+              </label>
+
+              <label class="contact-field contact-field--full">
+                <span class="contact-label">Subject</span>
+                <input class="contact-input" type="text" name="subject" placeholder="What this about ?" required />
+              </label>
+
+              <label class="contact-field contact-field--full">
+                <span class="contact-label">Message</span>
+                <textarea class="contact-input contact-textarea" name="message" placeholder="Tell me about your idea or project" rows="4" required></textarea>
+              </label>
+            </div>
+
+            <button class="btn contact-submit" type="submit">Send message</button>
+          </form>
+        </div>
+
+        <aside class="contact-aside" aria-label="Contact information">
+          <div class="contact-aside__title">Contact Info</div>
+          <div class="contact-aside__subtitle">Quick ways to reach me</div>
+
+          <div class="contact-info">
+            <div class="contact-info__item">
+              <div class="contact-info__label">Email</div>
+              <a class="contact-info__value" href="mailto:shreejalsthapit@gmail.com">shreejalsthapit@gmail.com</a>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__label">Location</div>
+              <div class="contact-info__value">Nepal</div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__label">Availability</div>
+              <div class="contact-info__value">Open for freelance</div>
+            </div>
+          </div>
+
+          <div class="contact-quick">
+            <a class="contact-quick__btn" href="#">LinkedIn</a>
+            <a class="contact-quick__btn" href="mailto:shreejalsthapit@gmail.com">Email</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  </div>
+
+  <footer class="footer-bar">
+    <div class="footer-bar__inner">
+      <div class="footer-stack">
+        <div class="footer-brand">© <span id="year">2026</span> Shreejal Sthapit</div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+    ↑
+  </button>
+
+  <script type="module" src="gg.js"></script>
+</body>
+</html>
